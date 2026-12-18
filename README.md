@@ -107,3 +107,7 @@ The logo is embedded in the program and used as the window and taskbar icon, and
 - `%APPDATA%\PrayerGuard\config.json` your settings
 - `%APPDATA%\PrayerGuard\state.json` lockout end time and breaks already shown today
 - `%APPDATA%\PrayerGuard\log.txt` errors, if any
+
+## Download
+|Version|Link|
+| PrayerGuard 0.1 | press here |
