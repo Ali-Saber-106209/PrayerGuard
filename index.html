@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PrayerGuard — offline prayer times for Windows</title>
+<meta name="claude:search" content="Landing and download page for PrayerGuard, a free Windows app that shows prayer times offline and gives you a prayer-time break by closing windows and shutting the PC down. Visitors read the features and download the installer. Green and gold design. Similar to a software download or GitHub release page.">
+<style>
+:root{--bg:#f2f7f4;--surface:#fff;--text:#14261f;--muted:#51655c;--line:#d8e4dd;--green:#0f3d2e;--green2:#1a5e46;--gold:#f0c45c;--onGreen:#fff;--soft:#e4efe9;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1713;--surface:#13241d;--text:#e8f1ec;--muted:#9bb3a8;--line:#24392f;--green:#0f3d2e;--green2:#1a5e46;--soft:#183027;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1713;--surface:#13241d;--text:#e8f1ec;--muted:#9bb3a8;--line:#24392f;--green:#0f3d2e;--green2:#1a5e46;--soft:#183027;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(180deg,var(--green2),var(--green));color:var(--onGreen);text-align:center;padding:56px 0 64px}
+.hero svg{width:104px;height:104px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.35))}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:14px 0 6px;letter-spacing:-.5px}
+.tag{font-size:1.15rem;max-width:560px;margin:0 auto 26px;color:#d4efe2}
+.btn{display:inline-block;background:var(--gold);color:#2a2000;font-weight:700;font-size:1.1rem;padding:15px 30px;border-radius:12px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.28);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.meta{margin-top:14px;font-size:.92rem;color:#b8dcc9}
+.meta a{color:#fff}
+section{padding:48px 0}
+h2{font-size:1.7rem;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.05rem;color:var(--green2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card h3{color:var(--gold)}}
+:root[data-theme="dark"] .card h3{color:var(--gold)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 58px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--green2);color:#fff;font-weight:700;display:grid;place-items:center}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.flow div{background:var(--soft);border-radius:12px;padding:16px}
+.flow b{display:block;color:var(--green2);margin-bottom:4px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .flow b{color:var(--gold)}}
+:root[data-theme="dark"] .flow b{color:var(--gold)}
+.note{border-left:4px solid var(--gold);background:var(--surface);border-radius:8px;padding:14px 16px;color:var(--muted);margin-top:18px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:var(--green);color:#b8dcc9;text-align:center;padding:30px 0;font-size:.92rem}
+footer a{color:#fff}
+.cta{text-align:center}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<svg viewBox="0 0 1024 1024" role="img" aria-label="PrayerGuard logo"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A5E46"/><stop offset="1" stop-color="#0c3326"/></linearGradient><mask id="m"><rect width="1024" height="1024" fill="#000"/><circle cx="471" cy="532" r="307" fill="#fff"/><circle cx="588" cy="501" r="252" fill="#000"/></mask></defs><rect width="1024" height="1024" rx="225" fill="url(#g)"/><rect width="1024" height="1024" fill="#F0C45C" mask="url(#m)"/><polygon fill="#F0C45C" points="676,323 698,386 765,387 711,427 731,491 676,453 621,491 641,427 587,387 654,386"/></svg>
+<h1>PrayerGuard</h1>
+<p class="tag">Offline prayer times for Windows, with a real break from your PC when it’s time to pray.</p>
+<a class="btn" id="dl" href="#">⬇ Download for Windows</a>
+<p class="meta">PrayerGuard_Setup.exe · about 11 MB · Windows 10/11 (64-bit) · Free · <a id="rel" href="#">View on GitHub</a></p>
+</div></header>
+
+<main>
+<section><div class="wrap">
+<h2>Everything you need, nothing you don’t</h2>
+<p class="sub">Simple, private and always ready, even without internet.</p>
+<div class="grid">
+<div class="card"><h3>Works offline</h3><p>Prayer times are calculated on your PC from your city’s coordinates. No account, no internet, no tracking.</p></div>
+<div class="card"><h3>Live countdown</h3><p>See the next prayer and the time left, plus all six times for the day in a clean window.</p></div>
+<div class="card"><h3>Prayer-time break</h3><p>Windows are minimized, you get a notification, and the PC shuts down after a countdown so you can pray.</p></div>
+<div class="card"><h3>Your choice</h3><p>Pick your city and method (Egyptian, MWL, Umm al-Qura, Karachi, ISNA), Asr style, and which prayers trigger a break.</p></div>
+<div class="card"><h3>Everything included</h3><p>Python is bundled in the installer, so there’s nothing else to install. It installs for your user only.</p></div>
+<div class="card"><h3>Starts with Windows</h3><p>Runs quietly in the taskbar and starts when you sign in, so a prayer break never gets missed.</p></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>What happens at prayer time</h2>
+<p class="sub">Four steps, fully automatic.</p>
+<div class="flow">
+<div><b>1. Windows minimize</b>and you hear a short beep.</div>
+<div><b>2. “It’s Dhuhr time”</b>appears with a 5-minute countdown.</div>
+<div><b>3. The PC shuts down</b>when the countdown ends.</div>
+<div><b>4. 15 minutes off</b>if you switch it on early, it shuts down again.</div>
+</div>
+<p class="note">Both times are adjustable in Settings. The shutdown closes apps without saving, so save your work when the notification appears.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>Install in a minute</h2>
+<p class="sub">No technical setup.</p>
+<ol class="steps">
+<li><b>Download</b> <code>PrayerGuard_Setup.exe</code> using the button above.</li>
+<li><b>Run it</b> and follow the wizard. If Windows shows “Windows protected your PC”, click <b>More info</b>, then <b>Run anyway</b>.</li>
+<li><b>Choose your city</b> in the Settings tab and click Save. Try “Try a break now” to see how it works, with no shutdown.</li>
+</ol>
+<p class="cta" style="margin-top:26px"><a class="btn" id="dl2" href="#">⬇ Download PrayerGuard</a></p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>Questions</h2>
+<p class="sub">&nbsp;</p>
+<details><summary>Why does Windows show “Unknown publisher”?</summary><p>The installer isn’t digitally signed yet, which needs a paid code-signing certificate. The app is published by Ali Saber AbdelHamid. Click “More info”, then “Run anyway”.</p></details>
+<details><summary>Does it need internet?</summary><p>No. Prayer times are calculated on your PC. Make sure Windows has the correct time zone, and compare the times with your local mosque, as methods can differ by a minute or two.</p></details>
+<details><summary>Can I turn off the shutdown for some prayers?</summary><p>Yes. Each prayer has its own checkbox on the Today tab, and you can change the warning and off-limits minutes in Settings.</p></details>
+<details><summary>How do I remove it?</summary><p>Open Windows Settings, then Apps, find PrayerGuard and click Uninstall. This also removes the startup entry and your saved settings.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p>© 2026 Ali Saber AbdelHamid · MIT License · <a id="repo" href="#">Source on GitHub</a></p>
+</div></footer>
+
+<script>
+// GitHub repository (on GitHub Pages the username is detected automatically).
+var GITHUB_USER = "Ali-Saber-106209", REPO = "PrayerGuard";
+try {
+  var h = location.hostname;
+  if (/\.github\.io$/.test(h)) {
+    GITHUB_USER = h.split(".")[0];
+    var p = location.pathname.split("/")[1];
+    if (p) REPO = p;
+  }
+} catch (e) {}
+var base = "https://github.com/" + GITHUB_USER + "/" + REPO;
+var file = base + "/raw/main/PrayerGuard_Setup.exe";
+document.getElementById("dl").href = file;
+document.getElementById("dl2").href = file;
+document.getElementById("rel").href = base + "/blob/main/PrayerGuard_Setup.exe";
+document.getElementById("repo").href = base;
+</script>
+</body>
+</html>
