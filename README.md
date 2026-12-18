@@ -48,7 +48,7 @@ Always sign with a timestamp (`/tr`) so the signature stays valid after the cert
 ## First steps
 
 1. Open the **Settings** tab, choose your city and calculation method, and click **Save settings**.
-2. Click **"Try a break now (no shutdown)"** to see exactly what a prayer break looks like. It never shuts the PC down.
+2. Click **"Try a break now (no shutdown)"** to see exactly what a prayer break looks like. It never shuts down the PC.
 
 ## Settings tab
 
@@ -109,5 +109,7 @@ The logo is embedded in the program and used as the window and taskbar icon, and
 - `%APPDATA%\PrayerGuard\log.txt` errors, if any
 
 ## Download
-|Version|Link|
-| PrayerGuard 0.1 | press here |
+
+**[Download PrayerGuard 0.1 for Windows (64-bit)](https://github.com/Ali-Saber-106209/PrayerGuard/raw/refs/heads/main/PrayerGuard_Setup.exe)**
+
+This link downloads the setup directly. Python is included; no separate installation is needed.
