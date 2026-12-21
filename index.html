@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PrayerGuard — offline prayer times for Windows</title>
-<meta name="claude:search" content="Landing and download page for PrayerGuard, a free Windows app that shows prayer times offline and gives you a prayer-time break by closing windows and shutting the PC down. Visitors read the features and download the installer. Green and gold design. Similar to a software download or GitHub release page.">
+<meta name="claude:search" content="Landing and download page for PrayerGuard, a free Windows app that shows prayer times offline and shows a calm full-screen sunset message with the prayer name and a countdown at each prayer time. Visitors read the features and download the installer. Green and gold design. Similar to a software download or GitHub release page.">
 <style>
 :root{--bg:#f2f7f4;--surface:#fff;--text:#14261f;--muted:#51655c;--line:#d8e4dd;--green:#0f3d2e;--green2:#1a5e46;--gold:#f0c45c;--onGreen:#fff;--soft:#e4efe9;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -55,7 +55,7 @@ footer a{color:#fff}
 <h1>PrayerGuard</h1>
 <p class="tag">Offline prayer times for Windows, with a real break from your PC when it’s time to pray.</p>
 <a class="btn" id="dl" href="#">⬇ Download for Windows</a>
-<p class="meta">PrayerGuard_Setup.exe · about 11 MB · Windows 10/11 (64-bit) · Free · <a id="rel" href="#">View on GitHub</a></p>
+<p class="meta">PrayerGuard_Setup_0.3.exe · about 11 MB · Windows 10/11 (64-bit) · Free · <a id="rel" href="#">View on GitHub</a></p>
 </div></header>
 
 <main>
@@ -65,7 +65,7 @@ footer a{color:#fff}
 <div class="grid">
 <div class="card"><h3>Works offline</h3><p>Prayer times are calculated on your PC from your city’s coordinates. No account, no internet, no tracking.</p></div>
 <div class="card"><h3>Live countdown</h3><p>See the next prayer and the time left, plus all six times for the day in a clean window.</p></div>
-<div class="card"><h3>Prayer-time break</h3><p>Windows are minimized, you get a notification, and the PC shuts down after a countdown so you can pray.</p></div>
+<div class="card"><h3>Full-screen prayer break</h3><p>A calm sunset screen with the prayer name and a countdown covers everything, and stays until the timer ends, so you can step away and pray.</p></div>
 <div class="card"><h3>Your choice</h3><p>Pick your city and method (Egyptian, MWL, Umm al-Qura, Karachi, ISNA), Asr style, and which prayers trigger a break.</p></div>
 <div class="card"><h3>Everything included</h3><p>Python is bundled in the installer, so there’s nothing else to install. It installs for your user only.</p></div>
 <div class="card"><h3>Starts with Windows</h3><p>Runs quietly in the taskbar and starts when you sign in, so a prayer break never gets missed.</p></div>
@@ -74,14 +74,15 @@ footer a{color:#fff}
 
 <section style="padding-top:0"><div class="wrap">
 <h2>What happens at prayer time</h2>
-<p class="sub">Four steps, fully automatic.</p>
+<p class="sub">Fully automatic, and nothing is closed or lost.</p>
 <div class="flow">
-<div><b>1. Windows minimize</b>and you hear a short beep.</div>
-<div><b>2. “It’s Dhuhr time”</b>appears with a 5-minute countdown.</div>
-<div><b>3. The PC shuts down</b>when the countdown ends.</div>
-<div><b>4. 15 minutes off</b>if you switch it on early, it shuts down again.</div>
+<div><b>1. A short beep</b>and the screen fills with the sunset scene.</div>
+<div><b>2. The prayer name</b>shows in Arabic, with “10:00 minutes left” below.</div>
+<div><b>3. It stays put</b>and can’t be minimized or switched away from.</div>
+<div><b>4. The timer ends</b>and your windows are right where you left them.</div>
 </div>
-<p class="note">Both times are adjustable in Settings. The shutdown closes apps without saving, so save your work when the notification appears.</p>
+<p><img src="docs/shot_break.jpg" alt="The full-screen prayer break: a sunset over a valley with the prayer name in Arabic and a countdown" style="width:100%;height:auto;border-radius:14px;margin-top:18px;border:1px solid var(--line)" onerror="this.style.display='none'"></p>
+<p class="note">The break length is adjustable in Settings (default 10 minutes). Your apps stay open, but you can’t use the PC until the timer ends.</p>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
@@ -90,7 +91,7 @@ footer a{color:#fff}
 <ol class="steps">
 <li><b>Download</b> <code>PrayerGuard_Setup.exe</code> using the button above.</li>
 <li><b>Run it</b> and follow the wizard. If Windows shows “Windows protected your PC”, click <b>More info</b>, then <b>Run anyway</b>.</li>
-<li><b>Choose your city</b> in the Settings tab and click Save. Try “Try a break now” to see how it works, with no shutdown.</li>
+<li><b>Choose your city</b> in the Settings tab and click Save. Click “Preview the full-screen message” to see how it looks. Press Esc to close the preview.</li>
 </ol>
 <p class="cta" style="margin-top:26px"><a class="btn" id="dl2" href="#">⬇ Download PrayerGuard</a></p>
 </div></section>
@@ -100,7 +101,7 @@ footer a{color:#fff}
 <p class="sub">&nbsp;</p>
 <details><summary>Why does Windows show “Unknown publisher”?</summary><p>The installer isn’t digitally signed yet, which needs a paid code-signing certificate. The app is published by Ali Saber AbdelHamid. Click “More info”, then “Run anyway”.</p></details>
 <details><summary>Does it need internet?</summary><p>No. Prayer times are calculated on your PC. Make sure Windows has the correct time zone, and compare the times with your local mosque, as methods can differ by a minute or two.</p></details>
-<details><summary>Can I turn off the shutdown for some prayers?</summary><p>Yes. Each prayer has its own checkbox on the Today tab, and you can change the warning and off-limits minutes in Settings.</p></details>
+<details><summary>Can I skip some prayers?</summary><p>Yes. Each prayer has its own checkbox on the Today tab, and you can change the break length in Settings. In an emergency, Ctrl+Alt+Del or Ctrl+Shift+Esc still opens Task Manager.</p></details>
 <details><summary>How do I remove it?</summary><p>Open Windows Settings, then Apps, find PrayerGuard and click Uninstall. This also removes the startup entry and your saved settings.</p></details>
 </div></section>
 </main>
